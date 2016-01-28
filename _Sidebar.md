@@ -1,2 +1,3 @@
 * [Home](https://github.com/khasang/SmartForecast/wiki)
-* [Отчеты](https://github.com/khasang/SmartForecast/wiki/Отчеты-о-встречах)
+* Отчеты
+    * [2015/11/15](https://github.com/khasang/SmartForecast/wiki/2015-11-15)
